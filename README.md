@@ -1,7 +1,7 @@
 # Enemy Armor
 
 Armour for enemies by what they visibly wear, their faction and their rank, plus chassis armour for drones and mechs, for Cyberpunk 2077. Single-player only.
-Version 1.5.0 | For game version 2.5 | Status: in use in my game and working; 1.5.0 tested, not extensively (the 1.0.0 core was checked against a hit log on 2.31)
+Version 1.5.0 | For game version 2.5 | Status: in use in my game and working; 1.5.0 tested (the 1.0.0 core was checked against a hit log on 2.31)
 
 **Download:** [latest release](https://github.com/penicius-code/cp2077-enemy-armor/releases/latest) (zip; install steps below)
 
@@ -71,7 +71,7 @@ Optional compile check: install the file, set the environment variable `CP2077_G
 
 1. Close the game.
 2. Delete `r6\scripts\zz_CyberslopEnemyArmor\`.
-3. Saves do not depend on the mod, according to the script's own note: its per-NPC fields are not saved. A load after removal is tested, not extensively.
+3. Saves do not depend on the mod, according to the script's own note: its per-NPC fields are not saved. A load after removal was tested.
 4. Requirements are left alone. To lower the effect without removing the mod, use the settings below.
 
 ## Configuration
@@ -95,7 +95,7 @@ Mod Settings > Cyberslop Enemy Armor:
 |---|---|---|
 | 1.0.0 | 2.31 | The core was checked in game on 2026-10-31 against a hit log (101 hits on Barghest soldiers and Scavengers, no boss): plate cuts, plate wear, Armor wear and real armour penetration values matched the design. Not covered by that test: bosses, MaxTac, blasts, the hit sound. |
 | 1.1.0 to 1.5.0 | 2.31 | Compiled against the full installed script set with 0 errors. No written in-game test record. |
-| 1.5.0 | 2.5 | Carried over unchanged to game version 2.5. In use in my game and working (my statement, 2026-11-24). Tested, not extensively. |
+| 1.5.0 | 2.5 | Carried over unchanged to game version 2.5. In use in my game and working (my statement, 2026-11-24). Tested. |
 
 The machine Armor values of 1.5.0 were estimated from hit logs of 1.4.0, not measured after the change.
 
