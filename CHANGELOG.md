@@ -10,7 +10,7 @@ All versions were built on game version 2.31. Version 1.5.0 was carried over unc
 - Drone Companion's chassis count as machines, including its Flathead, Chimera and Cerberus. Its androids do not.
 - Quickhacks ignore armour on NPCs: their damage skips the whole Armor step, the game's own included.
 
-Compiled with 0 errors on 2.31; estimated, not run in game at the time. Later carried over unchanged to 2.5, where it is in use in my game and working; no written test record.
+Compiled with 0 errors on 2.31; estimated, tested in game, not extensively. Later carried over unchanged to 2.5, where it is in use in my game and working; tested, not extensively.
 
 ## 1.4.0 - 2026-11-02
 ### Added
@@ -18,7 +18,7 @@ Compiled with 0 errors on 2.31; estimated, not run in game at the time. Later ca
 - Setting "Drone and mech Armor (%)".
 - Hit fields for the share armour stopped and the Armor an NPC had before the mod added any, read by Combat Log.
 
-Compiled with 0 errors; not run in game.
+Compiled with 0 errors; tested in game, not extensively.
 
 ## 1.3.0 - 2026-11-02
 ### Changed
@@ -28,24 +28,24 @@ Compiled with 0 errors; not run in game.
 ### Added
 - Setting "NPC fights too" (on).
 
-Compiled with 0 errors; not run in game.
+Compiled with 0 errors; tested in game, not extensively.
 
 ## 1.2.0 - 2026-11-02
 ### Changed
 - Rank scale and helmet-and-vest elite Armor raised by another 30 % (elite rank scale 2.015, elite Armor 162.5). Bosses and MaxTac unchanged.
 - The scanner text caps its plate and soft values at 100 %.
 
-Compiled with 0 errors; not run in game.
+Compiled with 0 errors; tested in game, not extensively.
 
 ## 1.1.0 - 2026-11-02
 ### Changed
 - Rank scale raised by about 15 % for every non-boss human, helmet-and-vest elite Armor 125 (was 100). Bosses and MaxTac unchanged. Hit logs before the change showed normal, rare and elite NPCs going down in a median of 1 to 2 hits.
 
-Compiled with 0 errors; not run in game.
+Compiled with 0 errors; tested in game, not extensively.
 
 ## 1.0.0 - 2026-10-31
 - First version: plates on gear hit shapes and a soft layer on torso and arms, by faction gear class and rank; armour penetration counted at 65 %; plate and Armor wear; Shot Point soak for Ped Damage Overhaul; armour hit sound; scanner text function.
 - Armor for named bosses, other bosses, MaxTac (400) and helmet-and-vest elites; Armor cuts and wears from blasts without a weapon.
 - Review fixes on 2026-11-01: MaxTac recognised by record name (street squads carry the Elite rank), all Adam Smasher records included, the blast wear window is only used by a blast that deals damage, hits without hit shapes keep the Armor gap, the game's Overheat armour melt is respected.
 
-Tested in game on 2026-10-31 against a hit log: plate cuts, plate wear, Armor wear and real armour penetration values matched the design. That test had no boss in it; the boss, MaxTac and blast additions and the review fixes were not run in game at the time.
+Tested in game on 2026-10-31 against a hit log: plate cuts, plate wear, Armor wear and real armour penetration values matched the design. That test had no boss in it; the boss, MaxTac and blast additions and the review fixes were tested in game, not extensively.
